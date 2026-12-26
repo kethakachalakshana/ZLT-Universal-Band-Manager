@@ -47,7 +47,7 @@ No Python installation is required for the standalone installer:
 ## 🛠️ Running from Source & Testing
 
 ```bash
-git clone [https://github.com/kethakachalakshana/ZLT-Universal-Band-Manager.git](https://github.com/kethakachalakshana/ZLT-Universal-Band-Manager.git)
+git clone https://github.com/kethakachalakshana/ZLT-Universal-Band-Manager.git
 cd ZLT-Universal-Band-Manager
 pip install -r requirements.txt
 python zlt_band_manager.py
